@@ -27,3 +27,9 @@ Session.vim
 
 # Dependency directories (remove the comment below to include it)
 tmp/**
+
+# Pi: share project settings and model definitions only.
+**/.pi/*
+!**/.pi/settings.json
+!**/.pi/models.json
+**/.pi/*/
